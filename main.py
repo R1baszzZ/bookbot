@@ -18,6 +18,5 @@ def main():
     list_sorted = list_of_dict(dict_of_characters_count)
 
     report(list_sorted, word_count, book_frankenstein_path)
-    print(sys.argv)
 
 main()  
